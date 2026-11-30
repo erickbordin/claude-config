@@ -29,3 +29,4 @@
 - [Estratégia de slideshows copycat](estrategia-slideshows-copycat.md) — fechada 24/11: copycat dos virais, IA sem metadados, rascunho no TikTok, som em alta sugerido por mim
 - [Site sem foto](site-sem-foto.md) — seucorre.app sem foto; fundo por grafismo, cor ou tipografia
 - [sed tira CRLF](sed-tira-crlf.md) — no Git Bash, sed -i vira LF e infla o diff; usar Edit ou python com newline=''
+- [Identidade visual oficial](identidade-visual-oficial.md) — regras de design no repo sarahnnour/SeucorreMarketing; ler o manual antes de qualquer peça
