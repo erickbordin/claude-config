@@ -31,3 +31,4 @@
 - [sed tira CRLF](sed-tira-crlf.md) — no Git Bash, sed -i vira LF e infla o diff; usar Edit ou python com newline=''
 - [Identidade visual oficial](identidade-visual-oficial.md) — regras de design no repo sarahnnour/SeucorreMarketing; ler o manual antes de qualquer peça
 - [Corrida do relógio](corrida-do-relogio.md) — Watch e Garmin pelo Apple Saúde, sem tela no pulso; mesclado e no ar em 01/12; falta TestFlight
+- [Faculdade no exterior em 2028](faculdade-no-exterior-2028.md) — 18 anos, IFSul Gravataí, quer computação de graça; falta renda, média e ano de conclusão
