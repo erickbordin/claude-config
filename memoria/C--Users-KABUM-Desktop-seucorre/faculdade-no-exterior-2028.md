@@ -11,6 +11,6 @@ Plano dele: sair pelo certificado do ENEM 2027 sem terminar o IFSul (o último a
 
 Cursos que quer: Ciência da Computação, Engenharia de Software ou IA; recusou Engenharia Informática e Engenharia da Computação.
 
-Decidido em 01/12/2026: aplicar para Minho (Ciências da Computação), Sapienza (ACSAI) e Milão + Pavia (Inteligência Artificial), que ranqueiam por prova (ENEM ou SAT), porque as notas da escola não são fortes. Sonho: EUA, perto de San Francisco.
+Decidido em 01/12/2026: aplicar para Minho (Ciências da Computação), Sapienza (ACSAI) e Milão + Pavia (Inteligência Artificial), que ranqueiam por prova (ENEM ou SAT), porque as notas da escola não são fortes; e Minerva (San Francisco, sem SAT) como 4ª opção. Sonho: EUA, perto de San Francisco.
 
 Falta confirmar: média escolar, patrimônio da família, fonte da renda e se a Itália aceita o certificado do ENEM.
