@@ -1,11 +1,11 @@
 ---
 name: corrida-do-relogio
-description: "Apple Watch e Garmin entram pelo Apple Saúde, sem tela no pulso; PR #234 e site #17 andam juntos; falta validar no TestFlight"
+description: "Apple Watch e Garmin entram pelo Apple Saúde, sem tela no pulso; no ar desde 01/12/2026; falta validar no TestFlight"
 metadata:
   type: project
 ---
 
-Em 01/12/2026 o Erick escolheu: o relógio só grava (sem tela do SeuCorre no pulso), plugin próprio em Swift lendo o Apple Saúde, Garmin incluído sem mapa, corridas confirmadas no prompt do Gemini. PR erickbordin/seucorre#234; site em rascunho erickbordin/seucorre-site#17, que só entra junto com o lançamento dessa versão.
+Em 01/12/2026 o Erick escolheu: o relógio só grava (sem tela do SeuCorre no pulso), plugin próprio em Swift lendo o Apple Saúde, Garmin incluído sem mapa, corridas confirmadas no prompt do Gemini. PRs erickbordin/seucorre#234 e erickbordin/seucorre-site#17 mesclados em 01/12/2026, backend com a V31 no ar.
 
 **Why:** "ninguém gosta de correr com o celular no bolso"; a API da Garmin estava com pedidos pausados.
 
