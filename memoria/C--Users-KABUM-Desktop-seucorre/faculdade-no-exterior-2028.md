@@ -7,4 +7,6 @@ metadata:
 
 Em 01/12/2026: 18 anos, ensino médio integrado ao técnico no IFSul Gravataí, sem ENEM, inglês intermediário. Quer Ciência da Computação ou Engenharia de Software no exterior a partir de 2028, de preferência de graça.
 
-Falta confirmar: se o último ano é 2027, média escolar e renda da família.
+Plano dele: sair pelo certificado do ENEM 2027 sem terminar o IFSul (o último ano seria 2028). Estimativa dele para a renda da família: R$ 15 a 20 mil por mês, passiva, não confirmada com os pais.
+
+Falta confirmar: média escolar, patrimônio da família, fonte da renda e se a Itália aceita o certificado do ENEM.
