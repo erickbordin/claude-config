@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: user
   originSessionId: 1d2548d8-ec80-4df8-b324-b4329dccb272
-  modified: 2026-12-02T15:40:10.513Z
+  modified: 2026-12-02T16:17:05.548Z
 ---
 
 Em 01/12/2026: 18 anos, ensino médio integrado ao técnico no IFSul Gravataí, sem ENEM, inglês intermediário. Quer Ciência da Computação ou Engenharia de Software no exterior a partir de 2028, de preferência de graça.
@@ -18,6 +18,6 @@ Decidido em 01/12/2026: aplicar para Minho (Ciências da Computação), Sapienza
 
 Sapienza respondeu em 02/12/2026 com e-mail genérico (achou que era para 2027/28): MoveIn abre em dezembro e fecha por volta de abril para quem mora fora, €30 por inscrição, no máximo 2 por ciclo; Universitaly de meados de março ao fim de junho; documentos por PDF a partir de setembro. Não respondeu sobre o certificado do ENEM; sugeri reenviar a pergunta direta, citando 2028/29.
 
-Em 02/12/2026 mudou o alvo: quer morar na Espanha e não quer parar de trabalhar durante a faculdade (comparou com a PUCRS, Engenharia de Software). Recomendei PUCRS + trabalho + visto de nômade digital da Espanha; alternativa é graduação na Espanha (estudante pode trabalhar até 30 h/semana desde 20/05/2025). Itália e Portugal deixam de combinar com o alvo.
+Em 02/12/2026 mudou o alvo: quer morar na Espanha e não quer parar de trabalhar durante a faculdade (comparou com a PUCRS, Engenharia de Software). Recomendei PUCRS + trabalho + visto de nômade digital da Espanha; alternativa é graduação na Espanha (estudante pode trabalhar até 30 h/semana desde 20/05/2025). Itália e Portugal deixam de combinar com o alvo. Objetivo fechado em 02/12/2026: morar na Espanha trabalhando remoto para empresa dos EUA. Recomendado: ENEM 2027 → PUCRS 2028 trabalhando remoto para os EUA → visto de nômade digital (3 anos de experiência ou diploma, renda ~€34 mil/ano) → nacionalidade espanhola com 2 anos de residência. IE University só com bolsa de 50% ou mais.
 
 Falta confirmar: média escolar, patrimônio da família, fonte da renda e se a Itália aceita o certificado do ENEM.
