@@ -87,7 +87,8 @@
     "stripe@claude-plugins-official": true,
     "lgpd-skills@lgpd-skills": true,
     "linkedin-agent@linkedin-agent-skill": true,
-    "claude-code-setup@claude-plugins-official": true
+    "claude-code-setup@claude-plugins-official": true,
+    "last30days@last30days-skill": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -118,6 +119,12 @@
       "source": {
         "source": "github",
         "repo": "Jakeschincariol/linkedin-agent-skill"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
       }
     }
   },
