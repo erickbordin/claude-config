@@ -1,0 +1,1 @@
+- [SeuCorre marketing](seucorre-marketing.md) — sem Reels no calendário; last30days configurado; lançamento 1/1/2027
